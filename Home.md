@@ -11,4 +11,4 @@
 - Sprint 2: Som användare vill jag kunna spara mina favoritväxter för att kunna hitta tillbaka till dom vid senare tillfälle. 
 - Sprint 2: Som en användare vill jag kunna logga in för att kunna ha all min data sparad till mitt konto. 
 - Sprint 2: Som en förälder vill jag kunna hitta växter som inte är giftiga för att säkra hemmet för mina barn. 
-- Sprint 2: Som användare vill jag bli påmind om när jag behöver titta till mina växter för att inte glömma bort dom.
+- Sprint 2: Som användare vill jag bli påmind om när jag behöver titta till mina växter för att inte glömma bort att ta hand om dom.
